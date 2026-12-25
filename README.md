@@ -9,11 +9,9 @@
 
 - 💡 I’m passionate about web technologies and enjoy building solutions that make a difference.
 
-- 🌱 I’m currently learning MERN stack.
-
-- 🤝 I’m looking for help with DevOps to enhance my skills.
+- 🌱 I’m currently a Full-Stack Junior Developer.
   
-- 💬 Ask me about **Nodejs, Symfony, Spring Boot, Angular and Object-Oriented Programming (OOP)**
+- 💬 Ask me about **React, Nodejs, Symfony, Spring Boot, Angular and Object-Oriented Programming (OOP)**
 
 - 📫 How to reach me **hibabelg7@gmail.com**.
   
